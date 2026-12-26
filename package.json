@@ -1,0 +1,1 @@
+{"name":"patchpilot","version":"0.1.0","private":true,"type":"module","description":"Evidence-first GitHub Actions failure analysis for pull requests","main":"src/server.js","scripts":{"start":"node src/server.js","test":"node --test test","build":"node --check src/server.js && node --check src/lib.js && node --check src/webhook.js"},"engines":{"node":">=20"}}
